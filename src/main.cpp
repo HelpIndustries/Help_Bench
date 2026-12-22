@@ -79,7 +79,8 @@ SOFTWARE.)";
 int version_info() {
     std::cout << "Help_Bench\n"
               << "Version: " << version << '\n'
-              << "Author: Xavi99\n"
+              << "Author: Help_Industries\n"
+              << "Website: https://github.com/HelpIndustries/Help_Bench\n"
               << "This program is licensed under the MIT License.\n";
     return 0;
 }
